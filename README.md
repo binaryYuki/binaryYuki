@@ -14,6 +14,10 @@ Anyway, if you ever want to compare CDN behaviour, feel free to send me a `curl`
 
 🛠️ **TestClaw** is my final-year project at King’s. I’m working with TG0 on it this year, so there’s some hardware mixed in with all the backend work for a change.
 
+📮 **[reportd](https://github.com/binaryYuki/pawpoint)** is my fork of [icco/reportd](https://github.com/icco/reportd). It collects what browsers report about a site: CSP violations, crashes, Web Vitals and Network Error Logging. I added MySQL storage, GitHub sign-in, a storage cap, and ingestion that replies right away and writes to the database in batches, so a slow database never holds up a browser. The part I use most is API projects. An API has no pages to measure, so it keeps only NEL reports and turns them into a success rate, weighted by each browser's sampling rate, plus a breakdown of where requests failed: DNS, connection or application. It still pulls in upstream changes every day.
+
+🐾 **[PawPulse](https://github.com/binaryYuki/pawpulse)** is a small Rust agent that runs on each Kubernetes node. Uptime checks from outside only see the front door. PawPulse looks from inside instead. It counts the ready backends each Service has on its own node and sends heartbeats to Better Stack and Pulsetic, with no Prometheus stack needed. When something goes down, the heartbeat carries the reason, something like `connection refused in 0.01s; ready 0/2; restarts 7; oom_killed`. It passes its end-to-end tests in containers, but it hasn't run on a real cluster yet, so that's next.
+
 ### Around the web
 
 You can reach me at [hello@catyuki.com](mailto:hello@catyuki.com) or find me on [LinkedIn](https://www.linkedin.com/in/tingzhanghuang/). I graduate in 2027 and I’m open to backend, platform or AI infra roles in the UK or Malta. [Here’s my CV](https://oss.catyuki.com/cv.pdf).
