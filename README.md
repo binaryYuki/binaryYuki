@@ -6,7 +6,7 @@ Most of my debugging starts with two answers that should match and don’t. The 
 
 ### What I’ve been up to
 
-🎵 **[Rhythm Realm](https://rr.gdueca.com]** is a music practice app I work on. One detail I like is how singing practice works. Your device figures out the pitch while you sing, so your recording stays with you. Lately I’ve been working on the AI side. Getting a model to write a new exercise is one thing. Getting it to write one the app can actually play has been the interesting bit.
+🎵 **[Rhythm Realm](https://rr.gdueca.com)** is a music practice app I work on. One detail I like is how singing practice works. Your device figures out the pitch while you sing, so your recording stays with you. Lately I’ve been working on the AI side. Getting a model to write a new exercise is one thing. Getting it to write one the app can actually play has been the interesting bit.
 
 🐈 **[catyuki.com](https://www.catyuki.com)** is my blog. Running it also gives me somewhere to try things out. Recently I’ve been comparing CDN routes and checking which files actually arrive Brotli-compressed. Yes, that included a PDF.
 
