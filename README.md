@@ -20,7 +20,7 @@ Anyway, if you ever want to compare CDN behaviour, feel free to send me a `curl`
 
 ### Around the web
 
-You can reach me at [hello@catyuki.com](mailto:hello@catyuki.com) or find me on [LinkedIn](https://www.linkedin.com/in/tingzhanghuang/). I graduate in 2027 and I’m open to backend, platform or AI infra roles in the UK or Malta. [Here’s my CV](https://oss.catyuki.com/cv.pdf).
+You can reach me at [hello@catyuki.com](mailto:hello@catyuki.com) or find me on [LinkedIn](https://www.linkedin.com/in/tingzhanghuang/). I graduate in 2027 and I’m open to SWE or SRE roles in the UK or Malta. [Here’s my CV](https://oss.catyuki.com/cv.pdf).
 
 <details>
   <summary>For the graphs 👀</summary>
