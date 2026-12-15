@@ -1,6 +1,6 @@
-# hey, I’m Tony 👋
+# hey, 👋
 
-I’m binaryYuki on GitHub. I study computer science at King’s College London, write Go, Python, Rust and Java, and run a blog at [catyuki.com](https://www.catyuki.com).
+I’m binaryYuki. I study computer science at King’s College London, write Go, Python, Rust and Java, and run a blog at [catyuki.com](https://www.catyuki.com).
 
 Most of my debugging starts with two answers that should match and don’t. The browser gets a `401` for `dashboard.js`, the pod returns `200` for the same file, and the bug is somewhere in between. So if you ever want to compare CDN behaviour, send me a `curl` command. I’ll probably run it.
 
@@ -18,7 +18,7 @@ Most of my debugging starts with two answers that should match and don’t. The 
 
 ### Around the web
 
-You can reach me at [hello@catyuki.com](mailto:hello@catyuki.com) or find me on [LinkedIn](https://www.linkedin.com/in/tingzhanghuang/). I graduate in 2027 and I’m open to SWE or SRE roles in the UK or Malta. [Here’s my CV](https://oss.catyuki.com/cv.pdf).
+You can reach me at [hello@catyuki.com](mailto:hello@catyuki.com). I graduate in 2027 and I’m open to SWE or SRE roles in the UK or Malta. [Here’s my CV](https://oss.catyuki.com/cv.pdf).
 
 <details>
   <summary>For the graphs 👀</summary>
