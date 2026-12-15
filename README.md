@@ -1,4 +1,4 @@
-# hey, 👋
+# hey 👋
 
 I’m binaryYuki. I study computer science at King’s College London, write Go, Python, Rust and Java, and run a blog at [catyuki.com](https://www.catyuki.com).
 
